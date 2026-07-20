@@ -58,3 +58,4 @@ Este projeto foi desenvolvido para praticar conceitos fundamentais de JavaScript
 ---
 
 **Desenvolvido como parte do curso de Lógica de Programação - Alura**
+
